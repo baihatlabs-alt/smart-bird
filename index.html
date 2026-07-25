@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Smart Bird</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="top-bar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <h1>Smart Bird</h1>
+      </div>
+      <div class="hud">
+        <div class="hud-pill" id="levelLabel">Level 1</div>
+        <div class="hud-pill" id="scoreLabel">0</div>
+        <div class="stars" id="starsLabel" aria-label="stars">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </header>
+
+    <main class="stage-wrap">
+      <canvas id="game" width="1280" height="720"></canvas>
+      <div class="bird-queue" id="birdQueue"></div>
+    </main>
+
+    <div class="overlay" id="overlay">
+      <div class="panel" id="panel">
+        <p class="eyebrow" id="panelEyebrow">Chào mừng</p>
+        <h2 id="panelTitle">Smart Bird</h2>
+        <p class="panel-copy" id="panelCopy">Kéo chim về phía sau, nhả để phóng. Phá trụ và hạ hết mục tiêu.</p>
+        <div class="panel-actions">
+          <button type="button" class="btn primary" id="btnPrimary">Chơi</button>
+          <button type="button" class="btn ghost" id="btnSecondary" hidden>Level tiếp</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/matter-js/0.19.0/matter.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
